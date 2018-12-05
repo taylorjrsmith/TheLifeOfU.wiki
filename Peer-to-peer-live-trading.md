@@ -1,0 +1,1 @@
+In addition to being able to trade with companions players will also be able to trade with other players on a live marketplace. Price caps will not be set however items will have recommended values. This way we can monitor how our users use the marketplace.
