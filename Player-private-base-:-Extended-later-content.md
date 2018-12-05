@@ -1,0 +1,1 @@
+It came to mind that we could incorporate some sort of base building attribute to the game. So players can enter lobbies play a match of "The life of U". Find items and gain money, xp and level up to improve and design their base. this will come with a level of crafting so items can't be directly bought some would require crafting 
