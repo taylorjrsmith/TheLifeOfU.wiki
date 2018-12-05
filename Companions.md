@@ -1,0 +1,1 @@
+Companions are essentially celebrities of your character type. the benefit of finding a companion is they have special quests (not custom content) which can earn more XP, money or rarer items. In addition you can train your skills with them and engage in trading.
