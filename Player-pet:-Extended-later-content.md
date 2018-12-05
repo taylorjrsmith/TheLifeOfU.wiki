@@ -1,0 +1,1 @@
+Another idea from Oliver was players can have a pet. This could have benefits when in scenario matches but requires you to look after your pet too
