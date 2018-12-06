@@ -5,5 +5,6 @@ Ideas:
 - Time lobbies (Random items assigned for specific lobbies)
 - Survival (this is the last to be alive)
 - Choose number of rounds ( This could be exploration mode, just seeing what different scenarios people have made)
+- XP at the end of the game for your account, for example winner gets 100 XP, 2nd gets 50 and 3rd gets 25, everyone else gets 10. Progress system to encourage people to come back and play, gives them a reason to play and win apart from entertainment.
 
 Please contribute ideas for the reason why you would keep playing the game until the end of the match
