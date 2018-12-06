@@ -6,3 +6,4 @@ In order for a user/player to come back and play the game we require some sort o
 - Collaborative missions (engagement with friends)
 - Ranking matchmaking
 - Competition
+- Levelling up system for extra perks
