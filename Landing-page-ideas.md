@@ -1,0 +1,1 @@
+idea 1 - We could include an email subscription, where people can subscribe and then they can get email updates from us when an update or when a build of the games is released. 
