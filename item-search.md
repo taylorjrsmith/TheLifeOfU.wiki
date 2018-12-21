@@ -1,1 +1,0 @@
-Once an item has been created a user can search for items that have already been created on the scenario builder, This will consists of a model that will pop-up prompting the user to type in an item or search through the list.
