@@ -1,1 +1,3 @@
 In the game each player will have an inventory of items. Items can be used to unlock aspects of scenarios, used to gain an effect or skill etc. Items will be 100% customisable by users within the Scenario builder. Creators will be able to create the design and artwork for items and upload them. Along with add their effects from a selected list of effects. Items before being used need to be approved by the admin team.
+
+Once an item has been created a user can search for items that have already been created on the scenario builder, This will consists of a model that will pop-up prompting the user to type in an item or search through the list.
