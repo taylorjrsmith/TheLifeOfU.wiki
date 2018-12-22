@@ -1,0 +1,1 @@
+Respect is a unit of currency but not to buy items but to gain access to special events and companionship quests. Respect is gained throughout the game by making good choices and also by doing good deeds. Upon approval of scenarios the approvals team will set a level of respect that can be gained or lost by choosing this option.
