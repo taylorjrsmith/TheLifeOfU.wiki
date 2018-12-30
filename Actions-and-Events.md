@@ -9,3 +9,4 @@ after an option is chosen within a scenario an action or event can take place as
 - Gain an item
 - flee
 - Choose your fate challenge
+- Trait action (down to logical luck, this will use the traits of the character to determine if the action is successful)
