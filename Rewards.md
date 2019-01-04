@@ -7,3 +7,5 @@ Where the player can gain a booster stat where the player can apply this one tim
 
 Meet their counterpart:
 This will give the player a one time chance to meet their counterpart e.g. if superhero meet ironman which they will grant the player with a special item.
+
+Daily Login Rewards 
